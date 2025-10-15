@@ -1,0 +1,2 @@
+[ERROR] - [2025-10-15 11:32:17] - 172.17.0.1 - valore non valido: "w"
+[LOG] - [2025-10-15 11:33:46] - 172.17.0.1 - From Celsius to Fahrenheit - 33° - 91.4°
